@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: chai-app
-        image: sahilsharma20/chai-app:v1.0.3
+        image: vikas2350/chai-app:tagname
         ports:
         - containerPort: 80
         env:
