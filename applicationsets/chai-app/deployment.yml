@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: chai-app
-        image: vikas2350/node-app:latest
+        image: vikas2350/chai-app:v1.0.0
         ports:
         - containerPort: 80
         env:
